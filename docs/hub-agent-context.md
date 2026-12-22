@@ -72,7 +72,7 @@ Page addresses start with hub.tekrevol.com/workspace. The part after the # is th
 - **Schedule** (#/schedule): a calendar of calls and key dates. Booking is at #/book.
 - **Data room** (#/data): signed documents, and files TekRevol has shared.
 - **Idea profile** (#/profile): the whole plan on one page. It can be downloaded, printed or shared as a read-only link.
-- **Reviewers** (#/reviewers): invite someone to read one part and comment.
+- **Reviewers** (#/reviewers): invite someone to read one part and comment. Comments on market size, launch plan, revenue and the proposal also show on those pages.
 - **Settings** (#/settings): details, email notifications, who has access, data download, and a request to delete the workspace.
 
 The nine parts are: Competitors, Customer conversations, Market size, Business model, Pricing, Revenue forecast, First version, Cost and timeline, Launch plan.
@@ -99,7 +99,7 @@ Data room items are links or pasted text, not file uploads. Each one is shared w
 These jobs still open in the older admin (/team.html), which has a different look. That is known:
 
 - Meetings, Team, Rate card, Add a client
-- System (admins only): errors, backups and email status. Open it from the older admin's own menu.
+- System health (admins only): errors, backups and email status
 - On a client's page: Estimate and proposal, Meetings, Messages
 
 Add a client can draft a profile from a call transcript. Staff check it before anything is saved.
@@ -116,7 +116,8 @@ Add a client can draft a profile from a call transcript. Staff check it before a
 | Apple | Built, not switched on |
 
 - There are no passwords.
-- A client stays signed in for 30 days on that device.
+- A client stays signed in for 30 days on that device. In Settings they can sign out on every device. Links they shared keep working.
+- Staff with a tekrevol.com account see a link to the team console in the workspace. Clients never see it.
 - Clients and staff have separate sign-ins. Being signed in to a workspace doesn't sign a staff member in to the console.
 - A private link opens one workspace only. It never proves who someone is, so it should go only to the person it's for.
 
@@ -126,7 +127,7 @@ Add a client can draft a profile from a call transcript. Staff check it before a
 
 ### Built and live
 - **NDA.** When booking a call, the client chooses to sign an NDA now or decide after the call. The default is after the call. The NDA never blocks a booking.
-- **Proposal.** Staff write it and send it. The client reads it in the workspace and can ask questions.
+- **Proposal.** Staff write it and send it. The client reads it in the workspace and can ask questions. If staff change the terms after it's signed, the client has to sign again.
 - **Engagement Agreement.** The client accepts a proposal by signing this. It carries the scope and fee from the proposal and includes the full Terms and Conditions. The client ticks a box to accept the terms, ticks a box to agree to sign electronically, and types their full name.
 - **Terms and Conditions.** Readable in the workspace at #/terms, with a version date.
 - **TekRevol's signature.** A listed TekRevol officer signs the agreement from the console.
@@ -164,15 +165,17 @@ Prices, discounts, sprint fees and build estimates are decisions for a person. E
 - There is no separate test site. Test on live with a test workspace, never a real client's.
 - A fix is not live until it's released. When someone asks "is X fixed?", the answer is "built, waiting for release" or "live", not "fixed".
 
-**Built, waiting for release (as of 22 December 2026):**
+**Released on 22 December 2026:**
 - A link to the team console for staff signed in to a client workspace, and links between the console and the older admin
 - A clear message when a sign-in email can't be sent
 - If TekRevol changes a proposal after the client signed, the client has to sign the new version
-- Emails when an NDA is signed and when TekRevol signs a document
+- Emails to staff when an NDA is signed, and to the client when TekRevol signs a document
 - Sign out on every device
 - Reviewer comments shown beside the part they're about
 - Privacy policy and website terms links on the public and sign-in pages
 - Better suggested names when a client leaves the idea name empty
+
+**Built, waiting for release:** nothing right now.
 
 ## 10. QA guidance
 
@@ -187,6 +190,8 @@ When asked for a test plan, always cover:
 - **Saving:** type an answer, reload, and check in a second browser.
 - **Booking and NDA:** book with "after the call" and with "sign now". The booking must go through both ways.
 - **Signing:** try a wrong name, a missing tick box, then a correct signature. Download the PDF and check the name, scope and fee.
+- **Sign out everywhere:** sign in on two browsers, use it in one, and check the other is signed out too.
+- **Changed proposal:** sign, change the price as staff, and check the client is asked to sign again.
 - **Emails:** the right person gets one email, and its link opens the right page.
 
 Rules for testing:
