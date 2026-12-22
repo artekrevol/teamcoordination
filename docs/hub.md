@@ -1,30 +1,39 @@
 # TekRevol Client Hub: what the assistant should know
 
-Address: https://hub.tekrevol.com.
+Address: https://hub.tekrevol.com. Full detail is in `docs/hub-agent-context.md`.
 
 ## What it is
 
-A customer-side workspace for TekRevol's clients. Clients use it to work through their product with TekRevol, from early validation to scaling, and to see proposals, documents and progress in one place. TekRevol strategists use a strategist console to see each client's workspace and shape engagements.
+A workspace for TekRevol's clients. Clients work through their product idea with TekRevol, from early validation to scaling, and see proposals, documents and progress in one place. TekRevol strategists use a strategist console to review each client's plan and shape engagements.
 
 ## Public and private parts
 
-- **Public:** the marketing page and free tools. Each tool has its own page at hub.tekrevol.com/tools/<tool>. Using a tool asks the person to sign up for a workspace.
-- **Private:** each client's workspace. It holds private client data and is only visible to that client and TekRevol strategists. Clients reach theirs through a link into their own room, not through the public home page.
+- **Public:** the home page and nine tools. Each tool has its own page at hub.tekrevol.com/tools/<tool>. Eight of the nine can be tried without signing up. Saving a result needs a workspace. Cost and timeline needs a workspace from the start, because a strategist prepares it.
+- **Private:** each client's workspace. It holds private client data. Only that client, the people they invite and TekRevol staff can open it. Clients reach it by signing in at hub.tekrevol.com/workspace, or with a private link TekRevol or the client sent them.
 
 ## Accounts
 
-Sign-up works with Google, Microsoft (Outlook) and Apple accounts. Signing in must only ever open your own workspace. Report anything else as a bug straight away, labelled `needs:owner`.
+Clients sign in with Google or an emailed link. Microsoft (Outlook) and Apple sign-in are built but not switched on. Staff sign in separately at hub.tekrevol.com/console with their tekrevol.com Google account.
+
+Signing in must only ever open your own workspace. Report anything else as a bug straight away, labelled `needs:owner`.
 
 ## Documents and signing
 
-The Hub workflow includes TekRevol document templates with e-signing at each step: an NDA around the first call, proposal terms, and the agreement signed on the document itself. The NDA must never block booking a call.
+Two documents are signed in the Hub, by typing a full name:
+
+- **The NDA.** Offered when booking a call. The client can sign then or decide after the call. It must never block booking a call.
+- **The Engagement Agreement.** Signing it is how a client accepts a proposal. It includes TekRevol's Terms and Conditions, which the client accepts with a tick box.
+
+Clients can't pay in the Hub today. Invoices, change orders and phase sign-off are not built.
 
 ## QA focus
 
 When writing test checklists, always include:
 
 - the happy path for the feature,
-- signing in with each account type,
+- signing in with Google and with an emailed link,
 - making sure one client can never see another client's workspace,
 - what a logged-out visitor sees,
 - phone width as well as desktop.
+
+Test only in a test workspace, never a real client's.
