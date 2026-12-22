@@ -1,0 +1,36 @@
+name: "RV platform: bug"
+description: "Something on app.revolventures.com isn't working"
+labels: ["ws:rv", "type:bug"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page address
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to repeat it
+      placeholder: |
+        1. Go to ...
+        2. Click ...
+        3. See ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected, and what happened instead
+    validations:
+      required: true
+  - type: textarea
+    id: shots
+    attributes:
+      label: Screenshots
+      description: Hide any customer data first.
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options: [Computer, Phone, Tablet]

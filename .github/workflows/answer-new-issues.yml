@@ -1,0 +1,31 @@
+# Replies to every new issue from a collaborator, without needing @claude.
+# Runs only for people with write access (a built-in check of the action).
+name: Answer new issues
+on:
+  issues:
+    types: [opened]
+concurrency:
+  group: issue-${{ github.event.issue.number }}
+  cancel-in-progress: false
+jobs:
+  answer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 1
+      - uses: anthropics/claude-code-action@v1
+        env:
+          GH_TOKEN: ${{ github.token }}
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          prompt: |
+            A new issue was opened: #${{ github.event.issue.number }} in ${{ github.repository }}.
+            Follow CLAUDE.md. Read the issue with `gh issue view ${{ github.event.issue.number }} --comments`,
+            read the docs for its workstream, then post one reply with `gh issue comment` and set the labels with `gh issue edit`.
+          claude_args: '--max-turns 8 --allowedTools "Read,Glob,Grep,Bash(gh issue view:*),Bash(gh issue comment:*),Bash(gh issue edit:*),Bash(gh label list:*)"'

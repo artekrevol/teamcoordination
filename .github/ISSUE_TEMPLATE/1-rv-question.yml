@@ -1,0 +1,21 @@
+name: "RV platform: question"
+description: "A question about app.revolventures.com"
+labels: ["ws:rv", "type:question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: One question per issue. Say what you were trying to do.
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page address
+      description: The address in your browser, if it's about a specific page.
+  - type: textarea
+    id: shots
+    attributes:
+      label: Screenshots
+      description: Drag images here. Hide any customer data first.

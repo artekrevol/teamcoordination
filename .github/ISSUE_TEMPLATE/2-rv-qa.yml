@@ -1,0 +1,23 @@
+name: "RV platform: QA request"
+description: "Ask for a test checklist for something on app.revolventures.com"
+labels: ["ws:rv", "type:qa"]
+body:
+  - type: input
+    id: feature
+    attributes:
+      label: What should be tested
+      description: "The feature, page or change, for example the Documents page."
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Why, and what "working" means
+      description: What changed or what you're worried about, and what a pass looks like.
+    validations:
+      required: true
+  - type: input
+    id: deadline
+    attributes:
+      label: Needed by
+      description: A date, or leave empty.
