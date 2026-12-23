@@ -27,7 +27,7 @@ Every client is on one of two tracks. TekRevol chooses the track. The client can
 | - | - | - |
 | Visitor | Reads the public pages and tries the tools | / or /tools |
 | Client (workspace owner) | Fills in the plan, books calls, signs, controls who has access | /workspace, on Home |
-| Teammate of the client | Opens one workspace with a private link and can edit it. Can't sign or manage access. | /workspace, on Home |
+| Teammate of the client | Invited by email by the client. Signs in with that email, then can read and edit the plan. Can't sign, export or manage access. | /workspace, on Home |
 | Invited reviewer | Reads one fixed copy of one part and comments. Can't open the workspace. | The review link they were sent |
 | Strategist (TekRevol staff) | Reviews plans, replies, schedules, sends proposals | The strategist console |
 | Admin (TekRevol staff) | Everything a strategist does, plus the team list, the rate card and the System page | The strategist console |
@@ -118,10 +118,12 @@ Add a client can draft a profile from a call transcript. Staff check it before a
 | Apple | Built, not switched on |
 
 - There are no passwords.
-- A client stays signed in for 30 days on that device. In Settings they can sign out on every device. Links they shared keep working.
+- A client stays signed in for 30 days on that device. In Settings they can sign out on every device. Teammates stay signed in.
 - Staff with a tekrevol.com account see a link to the team console in the workspace. Clients never see it.
 - Clients and staff have separate sign-ins. Being signed in to a workspace doesn't sign a staff member in to the console.
-- A private link opens one workspace only. It never proves who someone is, so it should go only to the person it's for.
+- **Teammates.** The client invites them by email in Settings, Team and access. The invitation opens only for someone signed in with that email. Removing a teammate ends their access on every device at once.
+- **Earlier edit links.** They ask for a sign-in. The first person to sign in becomes the teammate, and the link stops working. If someone says their link is used, the client should invite them by email.
+- **Private links TekRevol sends to a workspace owner** open one workspace without a sign-in. They should go only to the person they are for.
 
 **The rule that matters most: one client must never see another client's workspace.** Signing in opens only the workspaces that belong to that email address. If anyone sees someone else's workspace, name or data, it's urgent. Report it straight away and label it `needs:owner`. Describe what happened without copying the other client's data into the issue.
 
@@ -166,6 +168,11 @@ Prices, discounts, sprint fees and build estimates are decisions for a person. E
 - There is no fixed release day.
 - There is no separate test site. Test on live with a test workspace, never a real client's.
 - A fix is not live until it's released. When someone asks "is X fixed?", the answer is "built, waiting for release" or "live", not "fixed".
+
+**Released on 24 December 2026:**
+
+- Teammates are invited by email and must sign in
+- The MVP Launch Map uses the same budget choices as Cost and timeline
 
 **Released on 23 December 2026, second release (23-bug test report):**
 

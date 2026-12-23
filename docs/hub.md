@@ -9,7 +9,7 @@ A workspace for TekRevol's clients. Clients work through their product idea with
 ## Public and private parts
 
 - **Public:** the home page and nine tools. Each tool has its own page at hub.tekrevol.com/tools/<tool>. Eight of the nine can be tried without signing up. Saving a result needs a workspace. Cost and timeline needs a workspace from the start, because a strategist prepares it.
-- **Private:** each client's workspace. It holds private client data. Only that client, the people they invite and TekRevol staff can open it. Clients reach it by signing in at hub.tekrevol.com/workspace, or with a private link TekRevol or the client sent them.
+- **Private:** each client's workspace. It holds private client data. Only that client, the people they invite and TekRevol staff can open it. Clients reach it by signing in at hub.tekrevol.com/workspace, or with a private link TekRevol sent them. Their teammates are invited by email and must sign in.
 
 ## Accounts
 
