@@ -66,7 +66,7 @@ AI tools say what they send and ask for agreement before they run. The Business 
 Page addresses start with hub.tekrevol.com/workspace. The part after the # is the page.
 
 - **Home** (#/home): the next step, the strategist's note, messages and key dates.
-- **Plan** (#/plan): the nine parts and their review status. Each part opens at #/part/<part>. Answers save as the client types. If the client uses two devices, both sets of changes are kept. If both change the same answer, the last one to save wins. A finished tool run shows its part as in progress. On the last part, the button says "Still to finish" when an earlier part is not done.
+- **Plan** (#/plan): the nine parts and their review status. Each part opens at #/part/<part>. Answers save as the client types. If the client uses two devices, both sets of changes are kept. If both change the same answer, the last one to save wins. A finished tool run shows its part as in progress. A saved kit or a note marks Customer conversations as in progress. Once a part is done, its button leads to the same next step as Home. It says "Still to finish" when that step is an earlier part.
 - **Tools** (#/tools): the nine tools inside the workspace.
 - **Proposal** (#/proposal): the proposal, or what is still needed before one is sent. Called Release plan on the Scale track.
 - **Schedule** (#/schedule): a calendar of calls and key dates. Booking is at #/book.
@@ -81,7 +81,7 @@ The nine parts are: Competitors, Customer conversations, Market size, Business m
 
 **Booking a call.** If the strategist has connected Google Calendar, the client sees real free times and gets an invite with a video link. If not, the client asks for a time and the strategist confirms it. Request times are 9, 11, 2 and 4 in Austin, shown in the client's own time zone. Weekends and these US holidays are left out: New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving and Christmas Day.
 
-**Revenue forecast.** Monthly cancellations are taken off every month, from 0 to 100%. A number outside that range shows a notice.
+**Revenue forecast.** Monthly cancellations are taken off every month, from 0 to 100%. A number outside that range shows a notice. A yearly or one-off price is counted once per customer in year one. The comparison box shows year one with fewer and with more customers.
 
 **Engagement rooms.** For some clients TekRevol prepares a fuller room. It can have extra pages, such as Ideas and Research, and a Plan page that shows the sprint. Two clients can therefore see different menus. That is deliberate.
 
@@ -167,7 +167,17 @@ Prices, discounts, sprint fees and build estimates are decisions for a person. E
 - There is no separate test site. Test on live with a test workspace, never a real client's.
 - A fix is not live until it's released. When someone asks "is X fixed?", the answer is "built, waiting for release" or "live", not "fixed".
 
-**Released on 23 December 2026:**
+**Released on 23 December 2026, second release (23-bug test report):**
+
+- Yearly and one-off prices count once in the revenue forecast
+- Pricing cards show yearly amounts for a yearly model. "Yearly, per person" can be chosen
+- The three Data room documents download as PDFs. "Download my data" in Settings is still a .json file
+- "New idea" says other work is safe, and the form survives a reload
+- The phone menu shows every page
+- Signed-in clients see "Open my workspace" on the public pages
+- "Later this year" is now "6 to 12 months"
+
+**Released on 23 December 2026, first release:**
 
 - Work is no longer lost when a client uses more than one device
 - Competitor Scan shows a price only when it is on the linked page
