@@ -2,7 +2,7 @@
 
 Load this file into your agent. Answer from it first. Ask Claude in `artekrevol/teamcoordination` only when this file doesn't cover the question, or when the question needs a decision (see "When to escalate").
 
-Last updated: 22 December 2026. Product: https://hub.tekrevol.com
+Last updated: 25 December 2026. Product: https://hub.tekrevol.com
 
 ---
 
@@ -91,20 +91,24 @@ Address: hub.tekrevol.com/console. Staff sign in with their tekrevol.com Google 
 
 In the console:
 
-- **Clients:** every client, their track, stage and what needs attention.
-- **Leads:** everyone who signed up, where they came from, and a 30-day funnel. It can be downloaded as a spreadsheet.
-- **Reviews:** every part waiting for a strategist.
-- **A client's page:** track, everything the client entered, plan review, proposal status and extras, signed documents, and Data room items.
+- **Clients:** the one list of clients, with track, stage, deal status and who needs attention. It has search, filters and archived clients. The older list is gone.
+- **Leads:** everyone who signed up, where they came from, and a 30-day funnel. It has search and can be downloaded as a spreadsheet.
+- **Reviews:** every part waiting for a strategist, longest wait first, in working days. The wait counts from the client's last change to that part. Each link opens at its part.
+- **A client's page:** track, everything the client entered, plan review, proposal status and extras, signed documents, and Data room items. Staff can pick the client's strategist here. Messages shows how many are new.
 
 Data room items are links or pasted text, not file uploads. Each one is shared with the client or kept for the team only.
 
-These jobs still open in the older admin (/team.html), which has a different look. That is known:
+The staff menu is the same, in the same place, on every staff page. These jobs still open in the older admin (/team.html), which has a different look. That is known:
 
 - Meetings, Team, Rate card, Add a client
 - System health (admins only): errors, backups and email status
 - On a client's page: Estimate and proposal, Meetings, Messages
 
 Add a client can draft a profile from a call transcript. Staff check it before anything is saved.
+
+**"Accepted, not signed"** means the client accepted before signing was added to the Hub. Work should not start until the agreement is signed. A client can't accept without signing today.
+
+**Rate card.** Until an admin enters TekRevol's real rates and ticks "approved", its figures can't be used in an estimate. Sending an estimate written by hand asks for confirmation first.
 
 "See what the client sees" opens a read-only preview. Nothing done there is saved.
 
@@ -173,6 +177,17 @@ Prices, discounts, sprint fees and build estimates are decisions for a person. E
 
 - Teammates are invited by email and must sign in
 - The MVP Launch Map uses the same budget choices as Cost and timeline
+
+**Released on 25 December 2026 (staff pages only, clients see no change):**
+
+- One Clients page with search, filters and deal status
+- The same staff menu on every staff page
+- Search on Clients, Leads and Reviews
+- Reviews show the longest wait first and open at the right part
+- Staff can pick the strategist on the client page
+- Clients who accepted before signing was added show "Accepted, not signed"
+- Rate card figures that aren't approved can't go into an estimate
+- Required boxes have a star when adding a client
 
 **Released on 23 December 2026, second release (23-bug test report):**
 
