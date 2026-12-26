@@ -173,11 +173,6 @@ Prices, discounts, sprint fees and build estimates are decisions for a person. E
 - There is no separate test site. Test on live with a test workspace, never a real client's.
 - A fix is not live until it's released. When someone asks "is X fixed?", the answer is "built, waiting for release" or "live", not "fixed".
 
-**Released on 24 December 2026:**
-
-- Teammates are invited by email and must sign in
-- The MVP Launch Map uses the same budget choices as Cost and timeline
-
 **Released on 25 December 2026 (staff pages only, clients see no change):**
 
 - One Clients page with search, filters and deal status
@@ -188,6 +183,11 @@ Prices, discounts, sprint fees and build estimates are decisions for a person. E
 - Clients who accepted before signing was added show "Accepted, not signed"
 - Rate card figures that aren't approved can't go into an estimate
 - Required boxes have a star when adding a client
+
+**Released on 24 December 2026:**
+
+- Teammates are invited by email and must sign in
+- The MVP Launch Map uses the same budget choices as Cost and timeline
 
 **Released on 23 December 2026, second release (23-bug test report):**
 
