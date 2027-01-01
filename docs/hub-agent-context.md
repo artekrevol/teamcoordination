@@ -68,11 +68,12 @@ Page addresses start with hub.tekrevol.com/workspace. The part after the # is th
 - **Home** (#/home): the next step, the strategist's note, messages and key dates.
 - **Plan** (#/plan): the nine parts and their review status. Each part opens at #/part/<part>. Answers save as the client types. If the client uses two devices, both sets of changes are kept. If both change the same answer, the last one to save wins. A finished tool run shows its part as in progress. A saved kit or a note marks Customer conversations as in progress. Once a part is done, its button leads to the same next step as Home. It says "Still to finish" when that step is an earlier part.
 - **Tools** (#/tools): the nine tools inside the workspace, and a list of every saved result.
+- **Product review** (#/findings): what TekRevol found in a product that already exists, with screenshots and offers. It shows in the menu only after a strategist publishes one. Everyone in the workspace can read it and download it as a PDF or PowerPoint. Only the owner can ask for a proposal or an invoice, and asking commits them to nothing.
 - **Proposal** (#/proposal): the proposal, or what is still needed before one is sent. Called Release plan on the Scale track.
 - **Billing** (#/billing): invoices and receipts. It shows in the menu only after TekRevol sends an invoice, and only to the workspace owner.
 - **Schedule** (#/schedule): a calendar of calls and key dates. Booking is at #/book.
 - **Data room** (#/data): signed documents, and files TekRevol has shared.
-- **Idea profile** (#/profile): the whole plan on one page. It can be downloaded, printed or shared as a read-only link.
+- **Idea profile** (#/profile): the whole plan on one page. It can be downloaded, printed or shared as a read-only link. When all nine parts are reviewed, the client can also download a pitch deck as an editable PowerPoint. Until then it says how many are reviewed.
 - **Reviewers** (#/reviewers): invite someone to read one part and comment. Comments on market size, launch plan, revenue and the proposal also show on those pages.
 - **Settings** (#/settings): details, email notifications, who has access, data download, and a request to delete the workspace.
 
@@ -81,6 +82,8 @@ The nine parts are: Competitors, Customer conversations, Market size, Business m
 **Reviews.** A finished part goes to the strategist. It comes back as reviewed, or with a note asking for changes.
 
 **Booking a call.** If the strategist has connected Google Calendar, the client sees real free times and gets an invite with a video link. If not, the client asks for a time and the strategist confirms it. Request times are 9, 11, 2 and 4 in Austin, shown in the client's own time zone. Weekends and these US holidays are left out: New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving and Christmas Day.
+
+**Scanning again.** A new Competitor Scan never replaces earlier results by itself. The client chooses to keep both, use the new ones or keep what they have.
 
 **Revenue forecast.** Monthly cancellations are taken off every month, from 0 to 100%. A number outside that range shows a notice. A yearly or one-off price is counted once per customer in year one. The comparison box shows year one side by side with fewer and with more customers. The client can download it month by month, and can ask for an explanation of it. The explanation uses AI, never changes the numbers, and is marked out of date when the numbers change.
 
@@ -95,12 +98,13 @@ In the console:
 - **Clients:** the one list of clients, with track, stage, deal status and who needs attention. It has search, filters and archived clients. The older list is gone.
 - **Leads:** everyone who signed up, where they came from, and a 30-day funnel. It has search and can be downloaded as a spreadsheet.
 - **Reviews:** every part waiting for a strategist, longest wait first, in working days. The wait counts from the client's last change to that part. Each link opens at its part.
-- **A client's page** has six tabs:
+- **A client's page** has seven tabs:
   - **Overview:** track, strategist, everything the client entered, plan review, tips, proposal status, signed documents and Data room items.
+  - **Product review:** findings, screenshots and offers. A draft is private until it's published. Each publish is a new revision and emails the client. When the client asks for an offer, staff turn it into a draft proposal or invoice here. Nothing is sent until staff send it.
   - **Estimate and proposal:** feature sizes, the estimate, the proposal and its extras.
   - **Billing:** write, send and cancel invoices.
   - **Meetings** and **Messages.** Messages shows how many are new.
-  - **Settings and sales notes:** sales notes, the note on the client's home, known competitors, private links, archive and delete.
+  - **Settings and sales notes:** sales notes, the note on the client's home, known competitors, emailing the client their workspace link, private links, archive and delete.
 
 Data room items are links or pasted text, not file uploads. Each one is shared with the client or kept for the team only.
 
@@ -132,6 +136,8 @@ Add a client can draft a profile from a call transcript. Staff check it before a
 - **Teammates.** The client invites them by email in Settings, Team and access. The invitation opens only for someone signed in with that email. Removing a teammate ends their access on every device at once.
 - **Earlier edit links.** They ask for a sign-in. The first person to sign in becomes the teammate, and the link stops working. If someone says their link is used, the client should invite them by email.
 - **Private links TekRevol sends to a workspace owner** open one workspace without a sign-in. They should go only to the person they are for.
+- **The emailed workspace link** is different. Staff send it from Add a client or from Settings. It holds no key, and opens only for someone who signs in with the address on file. Check that address first, because whoever owns it can open the workspace.
+- **Links in Hub emails** open the page the email is about, after sign-in if needed.
 
 **The rule that matters most: one client must never see another client's workspace.** Signing in opens only the workspaces that belong to that email address. If anyone sees someone else's workspace, name or data, it's urgent. Report it straight away and label it `needs:owner`. Describe what happened without copying the other client's data into the issue.
 
@@ -167,7 +173,7 @@ Don't tell anyone these exist. Questions about what a clause means go to a perso
 - **There is no subscription or plan.** The workspace and tools are free while a client plans.
 - **AI has a daily limit** shared by everyone. Visitors share a smaller part of it. When it's used up, tools say today's limit has been reached. It resets at midnight UTC. The console shows staff how much has been used.
 - **Some actions have an hourly limit,** such as asking for sign-in links or running AI tools. The page says to try again later.
-- **Email has a daily limit.** Staff notices are held back first, so client emails keep going. Day-to-day notices go to the client's own strategist. All staff on the alert list hear when a client answers a proposal, signs or pays, or when no strategist is assigned.
+- **Email has a daily limit.** Staff notices are held back first, so client emails keep going. Day-to-day notices go to the client's own strategist. All staff on the alert list hear when a client answers a proposal, asks for an offer, signs or pays, or when no strategist is assigned.
 
 Prices, discounts, sprint fees and build estimates are decisions for a person. Escalate them.
 
@@ -179,7 +185,17 @@ Prices, discounts, sprint fees and build estimates are decisions for a person. E
 - Every change runs automatic checks before release.
 - A fix is not live until it's released. When someone asks "is X fixed?", the answer is "built, waiting for release" or "live", not "fixed".
 
-**Released on 1 January 2027:**
+**Released on 1 January 2027, second release:**
+
+- Product review, for clients whose product already exists
+- Pitch deck as an editable PowerPoint, once all nine parts are reviewed
+- Staff can email a client their workspace link
+- Emails open the page they're about
+- A new Competitor Scan asks before it replaces earlier results
+- Profiles drafted from a call no longer guess a founder's name
+- A test email button in System health
+
+**Released on 1 January 2027, first release:**
 
 - Invoices and receipts for clients, and a Billing tab for staff
 - Every staff job in one console. The older admin is gone
@@ -189,7 +205,7 @@ Prices, discounts, sprint fees and build estimates are decisions for a person. E
 - Fixed: after one failed save in the console, later saves failed until a refresh
 - Fixed: errors on the newer pages didn't reach System health
 
-Staff with a console tab open from before this release must reload it.
+Anyone with a Hub tab open from before these releases must reload it.
 
 **Released on 25 December 2026 (staff pages only, clients see no change):**
 
@@ -255,6 +271,7 @@ When asked for a test plan, always cover:
 - **Signing:** try a wrong name, a missing tick box, then a correct signature. Download the PDF and check the name, scope and fee.
 - **Sign out everywhere:** sign in on two browsers, use it in one, and check the other is signed out too.
 - **Changed proposal:** sign, change the price as staff, and check the client is asked to sign again.
+- **Product review:** in a test workspace, save a draft and check the client sees nothing. Publish it, read it as the client, download both files, ask for an offer, and check a teammate can't ask.
 - **Invoices:** send one in a test workspace, check the owner sees it and a teammate doesn't, and download the PDF. As an admin, record a payment and check the receipt.
 - **Emails:** the right person gets one email, and its link opens the right page.
 
@@ -262,7 +279,7 @@ Rules for testing:
 
 - Use a test workspace and an email address you own. Put "QA" in the idea name.
 - Never open, change or message a real client's workspace.
-- Marking a part reviewed, replying, or sending a proposal or invoice emails the client. Do it only in a test workspace.
+- Marking a part reviewed, replying, or sending a proposal, invoice or product review emails the client. Do it only in a test workspace.
 - AI tools cost money and share a daily limit. Run each one once.
 
 **Known non-issues (don't file these as bugs):**

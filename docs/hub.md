@@ -24,7 +24,7 @@ Two documents are signed in the Hub, by typing a full name:
 - **The NDA.** Offered when booking a call. The client can sign then or decide after the call. It must never block booking a call.
 - **The Engagement Agreement.** Signing it is how a client accepts a proposal. It includes TekRevol's Terms and Conditions, which the client accepts with a tick box.
 
-TekRevol can send invoices, and the client can read and download them and their receipts under Billing. Clients can't pay by card in the Hub today. Change orders and phase sign-off are not built.
+TekRevol can publish a product review with offers the client can ask for. TekRevol can send invoices, and the client can read and download them and their receipts under Billing. Clients can't pay by card in the Hub today. Change orders and phase sign-off are not built.
 
 ## QA focus
 
