@@ -2,7 +2,7 @@
 
 Load this file into your agent. Answer from it first. Ask Claude in `artekrevol/teamcoordination` only when this file doesn't cover the question, or when the question needs a decision (see "When to escalate").
 
-Last updated: 22 December 2026. Product: https://app.revolventures.com
+Last updated: 1 January 2027. Product: https://app.revolventures.com
 
 ---
 
@@ -39,6 +39,10 @@ Main navigation: **Today**, **Your business** (Overview, Work, Numbers, Journey,
 - Decisions waiting on the founder. Drafts are reviewed at /today/review.
 - The founder's gate and how close they are to clearing it.
 - What's coming up (calls, deadlines).
+- Each decision has an approve button, a second button and **Decide tomorrow**. The second button opens an optional note (up to 1,000 characters). Nothing is recorded until the founder sends it. Staff see the note next to the answer on the founder's page.
+- **Your recent answers** lists the founder's answers from the last 14 days.
+- The line saying what a yes starts is labelled **If you approve**.
+- Work with no update for over 7 days is shown as the last reported status.
 - It refreshes every day from the record. Decisions overtaken by newer evidence are retired automatically.
 - The AI can draft one decision a day. It never publishes to the founder on its own.
 
