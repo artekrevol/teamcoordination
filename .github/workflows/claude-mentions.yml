@@ -1,22 +1,28 @@
 # Replies when a collaborator mentions @claude in an issue comment.
+# scripts/answer.mjs calls the Claude API directly and checks that the author has write access.
 name: Claude mentions
 on:
   issue_comment:
     types: [created]
+concurrency:
+  group: issue-${{ github.event.issue.number }}
+  cancel-in-progress: false
 jobs:
   claude:
-    if: contains(github.event.comment.body, '@claude') && !github.event.issue.pull_request
+    if: contains(github.event.comment.body, '@claude') && !github.event.issue.pull_request && github.event.comment.user.type != 'Bot'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     permissions:
       contents: read
       issues: write
-      id-token: write
     steps:
       - uses: actions/checkout@v6
         with:
           fetch-depth: 1
-      - uses: anthropics/claude-code-action@v1
-        with:
-          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
-          claude_args: '--max-turns 8'
+          persist-credentials: false
+      - run: node scripts/answer.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ACTOR: ${{ github.event.comment.user.login }}
